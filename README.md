@@ -22,8 +22,8 @@ The dataset used is `blood.csv`, which contains patient records with the followi
 ## Installation
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/your-repository.git
-   cd your-repository
+   git clone https://github.com/HarshaPriya19/personalized-healthcare-recommendations.git
+   cd personalized-healthcare-recommendations
    ```
 2. Install dependencies:
    ```bash
